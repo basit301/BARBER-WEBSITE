@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sentobar | Luxury Barber</title>
+  <link rel="stylesheet" href="BARBER.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="IMAGES/hairstyle.png" alt="Sentobar Logo" />
+      <h1>Sentobar</h1>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#appointment">Appointment</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+
+    <a href="#appointment" class="btn-appointment">APPOINTMENT</a>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="tagline">BARBER SHOP IN TOWN!</p>
+      <h1>Making You Look Good<br>Awesome And Manly</h1>
+      <p class="subtitle">
+        There is a distinction between a beauty salon and a hair salon and although many small businesses.
+      </p>
+      <a href="#appointment" class="hero-btn">MAKE AN APPOINTMENT</a>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section id="services" class="services">
+    <div class="container">
+      <p class="section-tagline">SERVICES</p>
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-subtitle">
+        There is a distinction between a beauty salon and a hair salon and although many small businesses.
+      </p>
+
+      <div class="service-grid">
+        <div class="service-card">
+          <img src="IMAGES/haircut.png" alt="Hair Cut">
+          <h3>Hair Cut</h3>
+          <p>There is a distinction between a beauty salon and a hair salon and although many small businesses.</p>
+
+        </div>
+
+        <div class="service-card">
+          <img src="IMAGES/shaving-brush.png" alt="Shaving">
+          <h3>Shaving</h3>
+          <p>There is a distinction between a beauty salon and a hair salon and although many small businesses.</p>
+        </div>
+
+        <div class="service-card">
+          <img src="hairdryer.png" alt="Hairdryer">
+          <h3>Hairdryer</h3>
+          <p>There is a distinction between a beauty salon and a hair salon and although many small businesses.</p>
+        </div>
+
+        <div class="service-card">
+          <img src="IMAGES/moustache.png" alt="Mustache">
+          <h3>Mustache</h3>
+          <p>There is a distinction between a beauty salon and a hair salon and although many small businesses.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING SECTION ===== -->
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <p class="section-tagline">PRICING TABLE</p>
+      <h2 class="section-title">Pricing Plans</h2>
+      <p class="section-subtitle">
+        There is a distinction between a beauty salon and a hair salon and
+        although many small businesses.
+      </p>
+
+      <div class="pricing-grid">
+        <div class="pricing-item">
+          <div class="pricing-header">
+            <h3>Hair Cut</h3>
+            <span class="price">$29.00</span>
+          </div>
+          <p>Barber is a person whose occupation is mainly to cut dress groom style and shave men.</p>
+        </div>
+
+        <div class="pricing-item">
+          <div class="pricing-header">
+            <h3>Beard Trim Razor</h3>
+            <span class="price">$29.00</span>
+          </div>
+          <p>Barber is a person whose occupation is mainly to cut dress groom style and shave men.</p>
+        </div>
+
+        <div class="pricing-item">
+          <div class="pricing-header">
+            <h3>Hot Towel Shave</h3>
+            <span class="price">$39.00</span>
+          </div>
+          <p>Barber is a person whose occupation is mainly to cut dress groom style and shave men.</p>
+        </div>
+
+        <div class="pricing-item">
+          <div class="pricing-header">
+            <h3>Mustache Trim</h3>
+            <span class="price">$39.00</span>
+          </div>
+          <p>Barber is a person whose occupation is mainly to cut dress groom style and shave men.</p>
+        </div>
+
+        <div class="pricing-item">
+          <div class="pricing-header">
+            <h3>Kids Haircut</h3>
+            <span class="price">$49.00</span>
+          </div>
+          <p>Barber is a person whose occupation is mainly to cut dress groom style and shave men.</p>
+        </div>
+
+        <div class="pricing-item">
+          <div class="pricing-header">
+            <h3>Buzz Haircut</h3>
+            <span class="price">$49.00</span>
+          </div>
+          <p>Barber is a person whose occupation is mainly to cut dress groom style and shave men.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- APPOINTMENT SECTION -->
+  <section id="appointment" class="appointment-section">
+    <div class="appointment-container">
+      <div class="appointment-text">
+        <h5>MAKE APPOINTMENT</h5>
+        <h2>Make an appointment on our salon</h2>
+        <p>There is a distinction between a beauty salon and a hair salon and although many small businesses.</p>
+      </div>
+
+      <form action="https://formspree.io/f/mdkwrqeq" method="POST" class="appointment-form">
+        <h3>Get Your Appointment</h3>
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Name" required>
+          <input type="email" name="email" placeholder="Your email" required>
+        </div>
+        <div class="form-row">
+          <input type="tel" name="phone" placeholder="Phone Number" required>
+          <input type="date" name="date" required>
+        </div>
+        <div class="form-row">
+          <select name="service" required>
+            <option value="">Select Services</option>
+            <option>Haircut</option>
+            <option>Beard Trim</option>
+            <option>Facial</option>
+          </select>
+          <select name="barber" required>
+            <option value="">Choose Barbers</option>
+            <option>John Doe</option>
+            <option>Alex Smith</option>
+            <option>Michael</option>
+          </select>
+        </div>
+        <button type="submit">MAKE APPOINTMENT</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <section id="contact">
+    <footer class="footer">
+      <div class="footer-container">
+
+        <!-- Logo and Tagline -->
+        <div class="footer-box">
+          <h2 class="logo">✂ Sentobar</h2>
+          <p>We create styles for the way you look and the way you live!</p>
+          <div class="socials">
+            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://pinterest.com" target="_blank"><i class="fab fa-pinterest"></i></a>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-box">
+          <h3>Contact Us</h3>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> New York 450 2nd St, Suite 100, NY 84206</li>
+            <li>
+              <a href="mailto:contact@sentobar.com" class="contact-link">
+                <i class="fas fa-envelope"></i> contact@sentobar.com
+              </a>
+            </li>
+
+            <li><i class="fas fa-phone"></i> +1-202-555-0135</li>
+            <li><i class="fas fa-clock"></i> Mon - Sat: 9.00 – 18.00</li>
+          </ul>
+        </div>
+
+        <!-- Map Section -->
+        <div class="footer-box">
+          <h3>Find Us</h3>
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.884561163052!2d-73.98951212429192!3d40.74881777138733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259af18f8fbd7%3A0xadaa84f27a6b8e32!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1692109333379!5m2!1sen!2sus"
+              allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Photo Gallery -->
+        <div class="footer-box">
+          <h3>Photo Gallery</h3>
+          <div class="gallery">
+            <img src="IMAGES/haircut1.jpg" alt="">
+            <img src="IMAGES/haircut2.jpg" alt="">
+            <img src="IMAGES/haircut3.jpg" alt="">
+            <img src="IMAGES/haircut4.jpg" alt="">
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="footer-bottom">
+        <p>© Copyright 2025 DynamicLayers - All Rights Reserved</p>
+      </div>
+    </footer>
+  </section>
+
+  <script>
+    (function () { if (!window.chatbase || window.chatbase("getState") !== "initialized") { window.chatbase = (...arguments) => { if (!window.chatbase.q) { window.chatbase.q = [] } window.chatbase.q.push(arguments) }; window.chatbase = new Proxy(window.chatbase, { get(target, prop) { if (prop === "q") { return target.q } return (...args) => target(prop, ...args) } }) } const onLoad = function () { const script = document.createElement("script"); script.src = "https://www.chatbase.co/embed.min.js"; script.id = "11Os-UzahWvqmJKm95unQ"; script.domain = "www.chatbase.co"; document.body.appendChild(script) }; if (document.readyState === "complete") { onLoad() } else { window.addEventListener("load", onLoad) } })();
+  </script>
+  <script src="BARBER.js"></script>
+</body>
+
+</html>
